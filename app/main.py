@@ -165,3 +165,7 @@ def check_endpoint():
         "message": "This is a Checking endpoint!",
         "environment": settings.ENVIRONMENT
     }
+
+@app.get("/about", response_class=PlainTextResponse)
+def about_backend():
+    return "This is all backend"
